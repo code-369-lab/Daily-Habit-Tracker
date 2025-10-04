@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gamer Habit Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-container">
+    <h1>Daily Habit Tracker</h1>
+    <div class="xp-bar">
+      <div id="xp-fill"></div>
+      <span id="xp-text"></span>
+    </div>
+
+    <form id="habit-form">
+      <input type="text" id="habit-name" placeholder="Enter your new habit..." required />
+      <button type="submit">Add Habit</button>
+    </form>
+
+    <ul id="habit-list"></ul>
+  <h2>📊 Progress</h2>
+    <canvas id="progressChart"></canvas>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
